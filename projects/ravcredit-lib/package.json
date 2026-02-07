@@ -1,6 +1,6 @@
 {
   "name": "ravcredit-lib",
-  "version": "0.0.70",
+  "version": "0.0.71",
   "types": "./src/index.d.ts",
   "peerDependencies": {
     "@angular/common": "^21.1.2",
