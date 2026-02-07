@@ -12,10 +12,16 @@
     "skipLibCheck": true,
     "isolatedModules": true,
     "esModuleInterop": true,
-    "sourceMap": true,
-    "declaration": false,
+    "sourceMap": false,
+    "declaration": true,
+    "declarationDir": "./index.d.ts",
     "experimentalDecorators": true,
     "moduleResolution": "bundler",
+    "paths": {
+      "ravcredit-lib": [
+        "./dist/ravcredit-lib"
+      ]
+    },
     "importHelpers": true,
     "target": "ES2022",
     "module": "ES2022",

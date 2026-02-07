@@ -1,27 +1,27 @@
-# RavcreditWorkspace
+# Ravcredit Workspace / Ravcredit Lib
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 18.2.10.
+An Angular-focused utility library designed to standardize and reuse common frontend behavior across applications. It provides a shared set of utilities, helpers, and base objects so teams can work with consistent “Angular-ready” patterns throughout their frontend development (services, utilities, shared constants, and common integrations).
 
-## Development server
+This library is intended to be imported into Angular projects to reduce duplication, centralize shared logic, and keep implementations consistent across multiple apps and teams.
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
+## What this library provides
 
-## Code scaffolding
+- **Reusable utilities** for common frontend tasks (e.g., time/date helpers, HTTP/client helpers, notifications, payments-related helpers, etc.).
+- **Shared constants and messages** to keep UI copy and configuration consistent.
+- **Optional local persistence helpers** (e.g., IndexedDB utilities when needed).
+- **A foundation layer based on `ravcredit-core`** (base objects / core abstractions).
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+## Why use it?
 
-## Build
+- Avoid re-implementing the same logic across projects
+- Enforce consistent patterns and behavior in Angular apps
+- Faster feature delivery with shared, versioned building blocks
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
+## Requirements
 
-## Running unit tests
+- Angular (as a peer dependency)
+- Node.js + npm
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+## Install
 
-## Running end-to-end tests
-
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
-
-## Further help
-
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+Publish/install workflow depends on your registry setup. Typical usage:
